@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تاريخ تانية بكالوريا - الترم الأول</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>📚 تاريخ تانية بكالوريا - الترم الأول</h1>
+<p>البكالوريا المصرية | التاريخ المصري من 100 درجة | 12 درس - 3 وحدات</p>
+</header>
+<div class="container">
+
+<!-- الصفحة الرئيسية -->
+<div id="home" class="page">
+<div class="card">
+<h2 id="hello">أهلا بيكي</h2>
+<p>اكتبي اسمك عشان يظهر في النتائج</p>
+<input id="studentName" placeholder="اكتبي اسمك هنا...">
+<button onclick="setName()">حفظ اسمي ✅</button>
+</div>
+<div class="flex" id="homeStats"></div>
+<div class="card">
+<button class="gold" onclick="startFinal()">🎯 الامتحان الشامل - 30 سؤال - 45 دقيقة</button>
+<button onclick="show('dashboard');renderDashboard()">📊 لوحة تحكم الدرجات</button>
+</div>
+<div id="units"></div>
+</div>
+
+<!-- صفحة الامتحان -->
+<div id="quiz" class="page hidden">
+<div class="card">
+<h2 id="quizTitle"></h2>
+<div style="display:flex;justify-content:space-between"><b id="qCount"></b><b id="timer"></b></div>
+<div class="progress"><div id="qBar"></div></div>
+<div id="qBox"></div>
+<div class="flex">
+<button class="light" id="prevBtn" onclick="prevQ()">⬅ السابق</button>
+<button id="nextBtn" onclick="nextQ()">التالي</button>
+</div>
+</div>
+</div>
+
+<!-- صفحة النتيجة -->
+<div id="result" class="page hidden">
+<div id="resultBox"></div>
+<button onclick="goHome()">🏠 الرئيسية</button>
+<button class="gold" onclick="show('dashboard');renderDashboard()">📊 لوحة التحكم</button>
+</div>
+
+<!-- لوحة التحكم -->
+<div id="dashboard" class="page hidden">
+<h2>📊 لوحة تحكم الدرجات</h2>
+<div class="flex" id="dashStats"></div>
+<div class="card"><h3>أضعف دروس عندك</h3><div id="weakBox"></div></div>
+<div class="card"><h3>كل محاولاتك</h3><div id="dashTable"></div></div>
+<button onclick="exportText()">📋 نسخ النتائج</button>
+<button class="light" onclick="clearAll()">🗑️ مسح كل النتائج</button>
+<button onclick="goHome()">🏠 الرئيسية</button>
+</div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
